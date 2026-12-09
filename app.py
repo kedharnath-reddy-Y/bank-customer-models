@@ -68,6 +68,8 @@ with predict_tab:
         left.caption("Likely to leave" if churn_score >= 0.5 else "Likely to stay")
         right.metric("Estimated salary", f"{salary_estimate:,.0f}")
         right.caption(f"Dataset units · test MAE {report['salary']['Neural network']:,.0f}")
+        if report["salary"]["Neural network"] >= report["salary"]["Training median"]:
+            st.caption("The median salary baseline was more accurate on the test set.")
 
 with results_tab:
     st.caption(f"Both models were evaluated on {report['rows']['Test']:,} held-out customers.")
