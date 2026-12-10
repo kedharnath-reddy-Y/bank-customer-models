@@ -1,5 +1,7 @@
 # Bank Customer Models
 
+[Open the hosted Streamlit app](https://bank-customer-models.streamlit.app/)
+
 Train two small neural networks using the same bank customer profile. One estimates whether a customer will leave. The other estimates the dataset's salary field. The Streamlit app shows both outputs and compares each model with a simple baseline.
 
 ## Run in VS Code
